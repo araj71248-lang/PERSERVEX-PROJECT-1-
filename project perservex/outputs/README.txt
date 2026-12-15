@@ -1,0 +1,1 @@
+Generated from the bundled Perservex synthetic practice dataset. These are synthetic model outputs, not actual market performance. Files: equity_curve.png, drawdown.png, signals.png, full_backtest_ledger.csv, closed_trades.csv, train_test_metrics.csv.

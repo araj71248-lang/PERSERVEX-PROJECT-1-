@@ -1,0 +1,11 @@
+{
+  "short_window": 10,
+  "long_window": 30,
+  "initial_cash_usd": 10000,
+  "cost_bps_each_side": 10,
+  "position": "long_or_cash",
+  "signal": "close_t",
+  "fill": "open_t_plus_1",
+  "train_rows": 200,
+  "test_rows": 100
+}

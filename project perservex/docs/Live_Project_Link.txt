@@ -1,0 +1,6 @@
+LOCAL APPLICATION — NO PUBLIC LIVE URL CLAIMED
+
+Run locally from the project folder:
+.venv\Scripts\python.exe -m streamlit run app.py
+
+A public deployment URL has not been created. Deploy the app to a hosting provider only if the submission portal explicitly requires a public link.
